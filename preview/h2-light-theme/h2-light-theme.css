@@ -1051,10 +1051,10 @@ html.h2-light:not(#h2l) .h2l-aov-rec::before {
 /* person box, mapped from the 16:9 photo to the 16:10 card crop */
 html.h2-light:not(#h2l) .h2l-aov-box {
   position: absolute;
-  left: 61%;
-  right: 16%;
-  top: 17%;
-  bottom: 12%;
+  left: 67%;
+  right: 13%;
+  top: 22%;
+  bottom: 28%;
   border: 2px solid #ffd60a;
   border-radius: 6px;
   box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.25);
